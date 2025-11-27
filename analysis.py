@@ -1,3 +1,4 @@
+# Retail Performance Analysis - 2024 Quarterly Data
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
